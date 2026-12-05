@@ -2,7 +2,7 @@
 
 ## About Me
 
-I am a U.S. Marine Corps veteran and a cybersecurity student pursuing a bachelor's degree at SANS Technology Institute. My interest in cybersecurity has grown as I have learned more about networking, Linux, and how systems can be secured. I enjoy hands-on learning and working through problems that challenge my understanding. My long-term goal is to work in cloud security.
+I am a U.S. Marine Corps veteran and a cybersecurity student pursuing a bachelor's degree at SANS Technology Institute. My interest in cybersecurity has grown as I have learned more about networking, Linux, and how systems can be secured. I enjoy hands on learning and working through problems that challenge my understanding. My long-term goal is to work in cloud security.
 
 ## Certifications
 
